@@ -4,4 +4,4 @@ Les sites Hellotipi se meurent et beaucoup de gens se demandent comment récupé
 
 Vu le contexte je doute que le patron investira dans cette fonctionnalité, j'ai donc de mon côté commencé à patouiller un peu. Il s'avère que j'arrive à un outil qui commence à bien fonctionner donc je vais voir comment en faire profiter les autres.
 
-Ce n'est qu'un début, il reste encore beaucoup à faire, mais on quelque chose qui peut faire un bon point de départ.
+Ce n'est qu'un début, il reste encore beaucoup à faire, mais on a quelque chose qui peut faire un bon point de départ.
