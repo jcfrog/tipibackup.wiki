@@ -12,7 +12,7 @@ Le backup sait actuellement récupérer:
 - ◽ Nouvelles 
 - ✅ Albums (photos et videos OK)
 - ◽ Docs
-- ⛔ Arbre (n'est plus dosponible sur le site)
+- ⛔ Arbre (n'est plus disponible sur le site)
 - ⛔ Livres (ne sont plus disponibles sur le site)
 - ◽ Agenda (est-ce nécessaire?)
 - ◽ Annuaire
