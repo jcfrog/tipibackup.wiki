@@ -8,12 +8,12 @@ Ce n'est qu'un début, il reste encore [beaucoup à faire](https://github.com/jc
 
 Le backup sait actuellement récupérer:
 
-- 🔲 Messages
-- 🔲 Nouvelles 
+- ◽ Messages
+- ◽ Nouvelles 
 - ✅ Albums (manque encore les vidéos)
-- 🔲 Docs
+- ◽ Docs
 - ⛔ Arbre (n'est plus dosponible sur le site)
 - ⛔ Livres (ne sont plus disponibles sur le site)
-- 🔲 Agenda (est-ce nécessaire?)
-- 🔲 Annuaire
+- ◽ Agenda (est-ce nécessaire?)
+- ◽ Annuaire
 
