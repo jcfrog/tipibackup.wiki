@@ -10,7 +10,7 @@ Le backup sait actuellement récupérer:
 
 - ◽ Messages
 - ◽ Nouvelles 
-- ✅ Albums (manque encore les vidéos)
+- ✅ Albums (photos et videos OK)
 - ◽ Docs
 - ⛔ Arbre (n'est plus dosponible sur le site)
 - ⛔ Livres (ne sont plus disponibles sur le site)
