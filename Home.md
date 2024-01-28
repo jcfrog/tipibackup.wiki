@@ -18,5 +18,5 @@ Le backup sait actuellement récupérer:
 - ⛔ Arbre n'est plus disponible mais les fichiers GED sont directement téléchargeables sur le site. 
 - ⛔ Livres (ne sont plus disponibles sur le site)
 - ◽ Agenda (est-ce nécessaire?)
-- ◽ Annuaire
+- ✅ Annuaire
 
