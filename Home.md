@@ -11,11 +11,11 @@ Ce n'est qu'un début, il reste encore [beaucoup à faire](https://github.com/jc
 
 Le backup sait actuellement récupérer:
 
-- ◽ Messages
+- ✅ Messages
 - ◽ Nouvelles 
 - ✅ Albums (photos et videos OK)
 - ✅ Docs
-- ⛔ Arbre (n'est plus disponible sur le site)
+- ⛔ Arbre n'est plus disponible mais les fichiers GED sont directement téléchargeables sur le site. 
 - ⛔ Livres (ne sont plus disponibles sur le site)
 - ◽ Agenda (est-ce nécessaire?)
 - ◽ Annuaire
