@@ -12,7 +12,7 @@ Pour les reste à faire ou les suggestions, voir [les issues](https://github.com
 Le backup sait actuellement récupérer:
 
 - ✅ Messages
-- ◽ Nouvelles 
+- ✅ Nouvelles (le fichier html de la page de chaque nouvelle est sauvegardé, il se peut que des éléments inclus dans le html manquent à l'affichage)
 - ✅ Albums (photos et videos OK)
 - ✅ Docs
 - ⛔ Arbre n'est plus disponible mais les fichiers GED sont directement téléchargeables sur le site. 
