@@ -1,6 +1,6 @@
 # Login
 
-Pour pouvoir utiliser l'extension, il faut être identifié avec son compte helltipi et se rendre sur une page du tipi que dont on veut sauvegarder des données.
+Pour pouvoir utiliser l'extension (voir [ici](Tester-l'extension) pour l'installation), il faut être identifié avec son compte hellotipi et se rendre sur une page du tipi dont on veut sauvegarder des données.
 
 # Téléchargements
 
