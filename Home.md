@@ -22,7 +22,7 @@ Le backup sait actuellement récupérer:
 
 # Installation
 
-Pour l'instant il faut suivre une procédure un peu technique pour l'installation (voir [Tester l'extension](Tester-l'extension), on essaiera de faire plus simple si possible.
+Pour l'instant il faut suivre une procédure un peu technique pour l'installation (voir [Tester l'extension](Tester-l'extension)), on essaiera de faire plus simple si possible.
 
 # Comment ça marche
 
